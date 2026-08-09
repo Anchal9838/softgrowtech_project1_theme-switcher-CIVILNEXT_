@@ -1,0 +1,633 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+:root {
+    --page-bg: #F8FAFC;
+    --surface: #ffffff;
+    --text: #111827;
+    --muted: #475569;
+
+    --primary: #1565c0;
+    --primary-dark: #0d47a1;
+
+    --border: rgb(135, 192, 238);
+    --card-border: #ffffff;
+
+    --shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--page-bg);
+    color: var(--text);
+
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+#Container {
+    height: 100%;
+    width: 1360px;
+
+    background-color: var(--page-bg);
+
+    border: 2px solid var(--border);
+
+    margin-left: 5px;
+
+    transition: background-color 0.3s ease;
+}
+
+.header {
+    height: 100px;
+    width: 1358px;
+
+    background-color: var(--surface);
+
+    border: 2px solid var(--border);
+
+    text-align: center;
+
+    color: var(--primary);
+
+    float: left;
+
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease;
+}
+
+
+#logo {
+    height: 100px;
+    width: 100px;
+
+    border-radius: 100%;
+
+    float: left;
+}
+
+
+#logo img {
+    height: 95px;
+    width: 100px;
+
+    float: left;
+}
+
+
+.nav {
+    height: 100px;
+    width: 200px;
+
+    margin-left: 20px;
+    margin-top: 40px;
+
+    float: left;
+}
+
+
+.header a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+#btn {
+    height: 30px;
+    width: 90px;
+
+    background-color: rgb(9, 127, 217);
+
+    color: white;
+
+    margin-top: 40px;
+
+    border-radius: 30px;
+
+    border: none;
+
+    box-shadow: 0 5px 15px rgba(51, 5, 234, 0.1);
+
+    cursor: pointer;
+}
+
+.theme-toggle {
+    height: 34px;
+    min-width: 82px;
+
+    padding: 0 12px;
+
+    margin-top: 36px;
+    margin-right: 12px;
+
+    border: 1px solid var(--primary);
+
+    border-radius: 20px;
+
+    background-color: var(--surface);
+
+    color: var(--primary);
+
+    cursor: pointer;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 7px;
+
+    transition: 0.3s;
+}
+
+
+.theme-toggle:hover {
+    background-color: var(--primary);
+
+    color: white;
+
+    transform: translateY(-1px);
+}
+
+
+.theme-toggle i {
+    font-size: 14px;
+}
+
+.hero {
+    height: 500px;
+    width: 1360px;
+}
+
+
+.hero-content {
+    height: 500px;
+    width: 678px;
+
+    align-content: center;
+
+    float: left;
+}
+
+
+.hero-content h1 {
+    margin-left: 50px;
+
+    color: var(--primary);
+
+    font-size: 40px;
+    font-weight: bold;
+}
+
+
+.hero-content p {
+    margin-left: 50px;
+
+    color: var(--muted);
+
+    font-size: 15px;
+}
+
+
+#btn1 {
+    height: 35px;
+    width: 130px;
+
+    background-color: rgb(9, 127, 217);
+
+    color: white;
+
+    margin-top: 40px;
+    margin-left: 50px;
+
+    border-radius: 30px;
+
+    border: none;
+
+    box-shadow: 0 5px 15px rgba(3, 65, 249, 0.1);
+
+    cursor: pointer;
+}
+
+
+.hero-image {
+    width: 678px;
+    height: 500px;
+
+    text-align: center;
+
+    float: left;
+}
+
+
+.hero-image img {
+    width: 400px;
+    height: 400px;
+
+    margin-top: 100px;
+
+    border-radius: 20px;
+}
+
+.features {
+    height: 500px;
+    width: 1360px;
+}
+
+
+.features h2 {
+    color: var(--primary);
+
+    font-size: 40px;
+
+    align-items: center;
+
+    margin-left: 500px;
+    margin-top: 50px;
+}
+
+
+.features-container {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 30px;
+
+    padding: 40px;
+
+    height: 300px;
+    width: 1360px;
+
+    margin-top: 50px;
+}
+
+
+.features-card {
+    height: 250px;
+    width: 250px;
+
+    background-color: var(--surface);
+
+    color: var(--text);
+
+    border-radius: 20px;
+
+    border: 2px solid var(--card-border);
+
+    box-shadow: var(--shadow);
+
+    transition:
+        0.3s,
+        background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+
+.features-card:hover {
+    transform: translateY(-10px);
+}
+
+
+.features-card i {
+    font-size: 45px;
+
+    color: var(--primary-dark);
+
+    margin-top: 20px;
+    margin-left: 95px;
+}
+
+
+.features-card h3 {
+    margin-top: 35px;
+    margin-left: 45px;
+}
+
+
+.features-card p {
+    margin-left: 20px;
+
+    color: var(--muted);
+}
+
+.courses {
+    height: 500px;
+    width: 1360px;
+}
+
+
+.courses-container {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 40px;
+
+    margin-top: 50px;
+}
+
+
+.courses h2 {
+    color: var(--primary);
+
+    font-size: 40px;
+
+    align-items: center;
+
+    margin-left: 500px;
+    margin-top: 50px;
+}
+
+
+.courses-card {
+    height: 250px;
+    width: 250px;
+
+    margin-left: 120px;
+
+    float: left;
+
+    background-color: var(--surface);
+
+    color: var(--text);
+
+    border-radius: 20px;
+
+    border: 2px solid var(--card-border);
+
+    box-shadow: var(--shadow);
+
+    transition:
+        0.3s,
+        background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+
+.courses-card h3 {
+    margin-top: 35px;
+    margin-left: 30px;
+}
+
+
+.courses-card p {
+    margin-left: 30px;
+    margin-top: 10px;
+
+    color: var(--muted);
+}
+
+
+.courses-card span {
+    display: inline-block;
+
+    margin-top: 20px;
+
+    color: var(--primary-dark);
+
+    font-weight: bold;
+
+    margin-left: 75px;
+}
+
+
+.courses-card:hover {
+    transform: translateY(-10px);
+}
+
+.stats {
+    height: 250px;
+    width: 1360px;
+
+    background-color: blue;
+
+    color: #fff;
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 80px;
+
+    padding: 60px;
+
+    flex-wrap: wrap;
+
+    text-align: center;
+}
+
+
+.stat-box {
+    font-size: 42px;
+
+    margin-bottom: 10px;
+}
+
+.testimonials {
+    height: 500px;
+    width: 1360px;
+}
+
+
+.testimonials h2 {
+    color: var(--primary);
+
+    font-size: 40px;
+
+    align-items: center;
+
+    margin-left: 500px;
+    margin-top: 50px;
+}
+
+
+.testimonial-container {
+    height: 300px;
+    width: 1360px;
+
+    margin-top: 50px;
+}
+
+
+.testimonial {
+    height: 250px;
+    width: 250px;
+
+    margin-left: 120px;
+
+    float: left;
+
+    background-color: var(--surface);
+
+    color: var(--text);
+
+    border-radius: 20px;
+
+    border: 2px solid var(--card-border);
+
+    box-shadow: var(--shadow);
+
+    transition:
+        0.3s,
+        background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+
+.testimonial:hover {
+    transform: translateY(-10px);
+}
+
+
+.testimonial h4 {
+    margin-top: 35px;
+    margin-left: 30px;
+}
+
+
+.testimonial p {
+    margin-left: 30px;
+    margin-top: 30px;
+
+    color: var(--muted);
+}
+
+.cta {
+    height: 300px;
+    width: 1360px;
+
+    text-align: center;
+
+    background: #1565c0;
+
+    color: white;
+
+    padding-top: 50px;
+}
+
+
+.cta h2 {
+    font-size: 40px;
+
+    margin-bottom: 20px;
+}
+
+
+.cta p {
+    margin-bottom: 30px;
+
+    font-size: 18px;
+}
+
+
+.cta .btn {
+    display: inline-block;
+
+    padding: 10px 25px;
+
+    background: white;
+
+    color: #1565c0;
+
+    border-radius: 25px;
+
+    text-decoration: none;
+
+    font-weight: 600;
+}
+
+footer {
+    background: #111;
+
+    color: white;
+
+    padding: 25px;
+
+    text-align: center;
+}
+
+.dark-theme {
+    --page-bg: #0f172a;
+
+    --surface: #1e293b;
+
+    --text: #f8fafc;
+
+    --muted: #cbd5e1;
+
+    --primary: #60a5fa;
+
+    --primary-dark: #93c5fd;
+
+    --border: #334155;
+
+    --card-border: #475569;
+
+    --shadow: 0 5px 20px rgba(0, 0, 0, 0.35);
+}
+
+.dark-theme .header {
+    border-color: var(--border);
+}
+
+.dark-theme .header a {
+    color: var(--primary);
+}
+
+.dark-theme .hero-content h1 {
+    color: var(--primary) !important;
+}
+
+.dark-theme .features-card,
+.dark-theme .courses-card,
+.dark-theme .testimonial {
+    background-color: var(--surface);
+    color: var(--text);
+}
+
+.dark-theme .features-card i {
+    color: var(--primary-dark);
+}
+
+.dark-theme .courses-card span {
+    color: var(--primary-dark);
+}
+
+.dark-theme .stats {
+    background: #1d4ed8;
+}
+
+.dark-theme .cta {
+    background: #1e40af;
+}
+
+
+/* DARK FOOTER */
+
+.dark-theme footer {
+    background: #020617;
+}
+
+.dark-theme .theme-toggle {
+    background-color: #334155;
+
+    color: #f8fafc;
+
+    border-color: #60a5fa;
+}
+
